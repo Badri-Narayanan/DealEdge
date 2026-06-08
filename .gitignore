@@ -1,0 +1,22 @@
+# Claude Code workspace (local only — contains personal memory)
+.claude/
+
+# Source audio (not distributed)
+*.m4a
+
+# Local/generated artifacts (not part of the repo)
+*.docx
+build_plan_docx.py
+recording.conf
+
+# Superseded source files (renamed to DealEdge_Project_*)
+Real_Estate_Project_Idea_Summary.md
+Real_Estate_Project_Plan.md
+Real_Estate_Project_Requirements.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
